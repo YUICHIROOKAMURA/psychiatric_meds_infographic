@@ -1,0 +1,2 @@
+# psychiatric_meds_infographic
+精神科のくすり
